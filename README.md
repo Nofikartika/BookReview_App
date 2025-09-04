@@ -1,6 +1,3 @@
-# Book Review Server-side Application
-
-<img width="963" alt="6-register" src="https://github.com/i-am-nolan25/Book-Review-Server-Side-Application/assets/113712250/45472404-c432-4748-ab9e-bc1420618ebd">
 
 This repository contains a Book Review Server-side Application created as part of IBM's Developing Back-End Apps with Node.js and Express course. 
 
@@ -26,11 +23,3 @@ The project leverages Express server to seamlessly incorporate CRUD functionalit
 - Modify a book review (logged in users can modify only their own reviews)
 - Delete a book review (logged in users can delete only their own reviews)
 - (Multiple users) Access the application at the same time to view and manage different book reviews simultaneously
-
-### Getting Started
-
-Clone or download the repository to your local machine and explore the codebase to understand the Book Review Server-side Application. 
-
-### Contact
-
-If you have any questions, please feel free to reach out via my [email](nl020@bucknell.edu) or [LinkedIn](https://www.linkedin.com/in/naing-oo-lwin-nolan/).
